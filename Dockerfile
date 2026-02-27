@@ -1,9 +1,9 @@
-FROM ruby:2.7-alpine
+FROM ruby:3.4.8-alpine
 
 RUN apk add --no-cache git
 
 RUN set -x \
-  && gem install bundler:2.4.22 keycutter
+  && gem install bundler:2.3.27 keycutter
 
 COPY LICENSE README.md /
 
